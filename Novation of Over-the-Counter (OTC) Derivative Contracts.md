@@ -17,12 +17,26 @@ Cloze
     
 - {{c4::Parties must use a standard novation agreement devised by FEDAI, FIMMDA, or a CCP.::Documentation rule}}
 
-Extra: 'Novation' means the replacement of an Authorised Dealer with another Authorised Dealer in an OTC derivative contract between two counterparties (transferor, who steps out of the existing deal) to an OTC derivative transaction with a new contract between remaining party and a third party (transferee).
+Extra: 'Novation' is the replacement of an exiting counterparty (transferor) with a new third party (transferee), extinguishing the old contract and creating a new contract between the remaining party and the transferee.
 Source: ₩₩₩
 Tags: ;;;
 END
 
 ---
+
+START
+Basic++
+Who sets the standard framework for Foreign Exchange (FX) Derivatives under under RBI's neuidelines?
+Back: **FEDAI** (Foreign Exchange Dealers' Association of India)
+Footnotes:
+Source: ₩₩₩
+Reverse:
+Tags: ;;;
+END
+
+---
+
+
 
 # Notes
 
