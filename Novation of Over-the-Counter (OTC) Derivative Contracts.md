@@ -7,8 +7,17 @@ tags:
 
 START
 Cloze
-Four main guideline rules 
-Extra: 
+**RBI Rules for Novation of OTC Derivative Contracts:**
+
+- {{c1::The <b>remaining party</b> must give prior consent before the exiting party transfers its position.::Approval requirement}}
+    
+- {{c2::The novation* must be executed at the prevailing market rate.::Pricing rule}}
+    
+- {{c3::The existing contract's Mark-to-Market (MTM) value must be settled upfront between the transferor and transferee.::Valuation settlement}}
+    
+- {{c4::Parties must use a standard novation agreement devised by FEDAI, FIMMDA, or a CCP.::Documentation rule}}
+
+Extra: 'Novation' means the replacement of an Authorised Dealer with another Authorised Dealer in an OTC derivative contract between two counterparties (transferor, who steps out of the existing deal) to an OTC derivative transaction with a new contract between remaining party and a third party (transferee).
 Source: ₩₩₩
 Tags: ;;;
 END
