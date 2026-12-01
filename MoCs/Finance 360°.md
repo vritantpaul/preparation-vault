@@ -36,4 +36,12 @@
 
 \> Episodes:
 
-- [ ] [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
+- [x] [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
+
+---
+
+\> Cards:
+
+1. [[Novation of Over-the-Counter (OTC) Derivative Contracts]]
+
+---
