@@ -5,7 +5,7 @@ tags:
 ---
 TARGET DECK: Schemes
 
-START
+!START
 Basic++
 When was the <b>PM Mudra Yojana (PMMY)</b> scheme launched?
 Back: 2015
@@ -18,7 +18,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the nodal ministry of the <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: Ministry of Finance (MoF)
@@ -31,7 +31,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the implementing agency of the <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: National Credit Guarantee Trustee Company Ltd. (NCGTC)
@@ -44,7 +44,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the eligibility criteria for the <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: 
@@ -60,7 +60,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the features of the <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: 
@@ -81,7 +81,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the objectives of the <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: Financing of unincorporated and informal enterprises in manufacturing, trading and service sectors including activities allied to agriculture such as homestays, poultry, dairy, beekeeping etc. by way of providing Term Loan and/or Working Capital.
@@ -94,7 +94,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the full form of MUDRA in <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: Micro Units Development and Refinance Agency Ltd
@@ -107,7 +107,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the different types of loans under <b>PM Mudra Yojana (PMMY)</b> scheme?
 Back: 

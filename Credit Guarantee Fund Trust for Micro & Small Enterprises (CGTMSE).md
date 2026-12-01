@@ -5,7 +5,7 @@ tags:
 ---
 TARGET DECK: Schemes
 
-START
+!START
 Basic++
 When was the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme launched?
 Back: 2000
@@ -18,7 +18,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the nodal ministry of the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back: Ministry of Micro, Small and Medium Enterprises
@@ -31,7 +31,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What agencies jointly established of the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back: 
@@ -47,7 +47,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the $Centre : SIDBI$ budgetary split of the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back: 4:1
@@ -60,7 +60,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the tenure of the guarantee cover under <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back: 5 years (or as specified)
@@ -73,7 +73,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the features of the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back:
@@ -89,7 +89,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the objective of the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back: To make available collateral-free credit to Micro and Small Enterprise sector(MSEs) by providing credit guarantee to Member Lending Institutions (MLIs).
@@ -102,7 +102,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the eligibility criteria for the <b>Credit Guarantee Fund Trust for Micro & Small Enterprises (CGTMSE)</b> scheme?
 Back: New and existing Micro and Small Enterprises engaged in manufacturing or service activity excluding Agriculture, Self Help Groups (SHGs), etc.

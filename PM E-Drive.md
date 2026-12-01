@@ -5,7 +5,7 @@ tags:
 ---
 TARGET DECK: Schemes
 
-START
+!START
 Basic++
 When was the <b>PM E-Drive</b> scheme launched?
 Back: 2024
@@ -18,7 +18,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the nodal ministry of the <b>PM E-Drive</b> scheme?
 Back: Ministry of Heavy Industries (MoHI)
@@ -31,7 +31,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the budgetary outlay of the <b>PM E-Drive</b> scheme?
 Back: ₹10,900
@@ -44,7 +44,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the tenure of the <b>PM E-Drive</b> scheme?
 Back: 1st October 2024 to 31st July 2026*
@@ -57,7 +57,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What vehicles are covered under the <b>PM E-Drive</b> scheme?
 Back: 
@@ -75,7 +75,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the objectives of the <b>PM E-Drive</b> scheme?
 Back: 
@@ -92,7 +92,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 How much is allocated for demand incentives under the <b>PM E-Drive</b> scheme?
 Back: ₹3,679 Crore
@@ -105,7 +105,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 How much is allocated for <b>Electric Vehicle Public Charging Stations (EVPCs)</b> under the <b>PM E-Drive</b> scheme?
 Back: ₹2,000 Crore
@@ -118,7 +118,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 How much is allocated for modernisation of test agencies under the <b>PM E-Drive</b> scheme?
 Back: ₹780 Crore
