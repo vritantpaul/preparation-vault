@@ -5,7 +5,7 @@ tags:
 ---
 TARGET DECK: Schemes
 
-START
+!START
 Basic++
 When was the <b>VB-G RAM G</b> scheme launched?
 Back: 2025*
@@ -18,7 +18,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the nodal ministry of the <b>VB-G RAM G</b> scheme?
 Back: Ministry of Rural Development (MoRD)
@@ -31,7 +31,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the implementing agency of the <b>VB-G RAM G</b> scheme?
 Back: Panchayati Raj Institutions*
@@ -44,7 +44,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the budgetary outlay of the <b>VB-G RAM G</b> scheme?
 Back: ₹1,51,282 Crore*
@@ -57,7 +57,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the $Centre : State$ budgetary split of the <b>VB-G RAM G</b> scheme?
 Back: 
@@ -74,7 +74,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What is the tagline of the <b>VB-G RAM G</b> scheme?
 Back: Reforming MGNREGA for Viksit Bharat.
@@ -87,7 +87,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the features of the <b>VB-G RAM G</b> scheme?
 Back: 
@@ -105,7 +105,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 What are the full form of <b>VB-G RAM G</b> scheme?
 Back: Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin)
@@ -118,7 +118,7 @@ END
 
 ---
 
-START
+!START
 Basic++
 Under the <b>VB-G RAM G</b> scheme, wage employment is linked to asset creation in which four priority areas?
 Back: 
