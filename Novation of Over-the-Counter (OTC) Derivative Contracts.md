@@ -50,6 +50,20 @@ END
 
 ---
 
+START
+Basic++
+What are the two exceptions to RBI's Novation Guidelines?
+Back: Novation undertaken by:
+1. By a Central Counterparty (CCP) for settlement purposes.
+- {{c2::Novation undertaken under RBI's earlier 2013 circular on novation of OTC contracts.::Legacy circular exemption}}
+Footnotes:
+Source: ₩₩₩
+Reverse:
+Tags: ;;;
+END
+
+---
+
 # Notes
 
 \> **Authorised Dealer (AD):** A bank or financial institution specially licensed by the RBI under <b>FEMA (Foreign Exchange Management Act)</b> to deal in **foreign exchange**.
@@ -71,6 +85,16 @@ END
 \> **MTM (Mark-to-Market)** is the process of calculating the current real-world profit or loss of a financial contract based on **today’s live market price**, rather than the original price locked in when the deal was first signed.
 
 ![[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf#page=6]]
+
+<br>
+
+\> A <b>Central Counterparty (CCP)</b> is a regulated financial institution that steps right into the middle of a trade between a buyer and a seller, acting as the buyer to every seller and the seller to every buyer.
+
+- Original trade: Bank A agrees to trade directly with Bank B.
+
+- With a CCP: The original deal is split into two separate contracts—Bank A trades with the CCP, and the CCP trades with Bank B.
+
+ <b>Clearing Corporation of India Limited (CCIL)</b> acts as the primary Central Counterparty for India's government securities, foreign exchange, and money markets.
 
 ---
 ## Key Terms
