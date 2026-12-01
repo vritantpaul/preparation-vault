@@ -30,3 +30,10 @@
 
 ---
 
+# ⭐ Current
+
+## October
+
+\> Episodes:
+
+- [ ] [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
