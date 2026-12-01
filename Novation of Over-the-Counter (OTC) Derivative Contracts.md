@@ -2,14 +2,13 @@
 tags:
   - ObsidianToAnki
 ---
-
 TARGET DECK: Finance CA
 
 # Cards
 
 START
 Cloze
-**RBI Rules for Novation of OTC Derivative Contracts:**
+**SEBI Rules for Novation of OTC Derivative Contracts:**
 
 - {{c1::The <b>remaining party</b> must give prior consent before the exiting party transfers its position.::Approval requirement}}
 - {{c2::The <b>Novation</b>* must be executed at the prevailing market rate.::Pricing rule}}
@@ -20,8 +19,8 @@ Extra: \* 'Novation' is the replacement of an exiting counterparty (transferor) 
 \***
 ^ Alternatively, they may use a standard master agreement for novation transactions.
 Source: [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
-Tags: 
-<!--ID: 1796109917346-->
+Tags: B&F
+<!--ID: 1796110344580-->
 END
 
 ---
@@ -35,8 +34,8 @@ Footnotes: \* Or by a Central Counterparty (CCP)^
 ^ A <b>Central Counterparty (CCP)</b> is a regulated financial institution that steps right into the middle of a trade between a buyer and a seller, acting as the buyer to every seller and the seller to every buyer.
 Source: [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
 Reverse:
-Tags: 
-<!--ID: 1796109917391-->
+Tags: B&F
+<!--ID: 1796110344658-->
 END
 
 ---
@@ -50,8 +49,8 @@ Footnotes: \* Or by a Central Counterparty (CCP)^
 ^ A <b>Central Counterparty (CCP)</b> is a regulated financial institution that steps right into the middle of a trade between a buyer and a seller, acting as the buyer to every seller and the seller to every buyer.
 Source: [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
 Reverse:
-Tags: 
-<!--ID: 1796109917427-->
+Tags: B&F
+<!--ID: 1796110344708-->
 END
 
 ---
@@ -67,8 +66,8 @@ Back: Novation undertaken:
 Footnotes:
 Source: [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
 Reverse:
-Tags: 
-<!--ID: 1796109917458-->
+Tags: B&F
+<!--ID: 1796110344758-->
 END
 
 ---
@@ -86,15 +85,15 @@ Extra: \* Suppose Tata Motors (Remaining Party) originally signed a currency der
 - If Tata Motors had never taken a loan from ICICI Bank, ICICI Bank could not step in.
 
 Source: [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
-Tags: 
-<!--ID: 1796109917488-->
+Tags: B&F
+<!--ID: 1796110344807-->
 END
 
 ---
 
 # Notes
 
-\> Authorised Dealer (AD): A bank or financial institution specially licensed by the RBI under <b>FEMA (Foreign Exchange Management Act)</b> to deal in foreign exchange.
+\> An Authorised Dealer (AD) is a bank or financial institution specially licensed by the RBI under <b>FEMA (Foreign Exchange Management Act)</b> to deal in foreign exchange.
   
 > [!NOTE]
 > In practice, the exact same large banks often act as both—they are called Authorised Dealers when handling foreign currency contracts, and Market Makers when handling domestic Rupee contracts.
@@ -110,7 +109,7 @@ END
 
 <br>
 
-\> **MTM (Mark-to-Market)** is the process of calculating the current real-world profit or loss of a financial contract based on today’s live market price, rather than the original price locked in when the deal was first signed.
+\> <b>MTM (Mark-to-Market)</b> is the process of calculating the current real-world profit or loss of a financial contract based on today’s live market price, rather than the original price locked in when the deal was first signed.
 
 ![[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf#page=6]]
 
