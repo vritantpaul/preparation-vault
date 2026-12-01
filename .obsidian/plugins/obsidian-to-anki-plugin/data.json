@@ -8,7 +8,8 @@
       "Basic++": "",
       "Cloze": "",
       "Image Occlusion": "",
-      "Image Occlusion Enhanced": ""
+      "Image Occlusion Enhanced": "",
+      "Vocab": ""
     },
     "FILE_LINK_FIELDS": {
       "Basic": "Front",
@@ -252,7 +253,7 @@
     "MoCs/Alternate Source of Finance.md": "c8341a6570e463e7950fe68e7a3bc09c",
     "MoCs/Affairs Cloud.md": "c3e45c7e10b1457089709c3a9d2a7f83",
     "Miscellaneous/Prompts.md": "331c718a966a6dabfbbb812a34b03a60",
-    "Miscellaneous/Miscellaneous.md": "efa4493c0077955b3e05a95839c6b91c",
+    "Miscellaneous/Miscellaneous.md": "ebed73313e9678e56218fcdd3d926d5b",
     "Miscellaneous/How to Do Schemes.md": "a072fffa84e2c6425161eb5d3135da36",
     "Measurement of National Income.md": "aec3f4b0d4b1f0de34b8b3e577cfad13",
     "Liabilities.md": "5f59a70289ff45d23da4bc9940907a2d",
@@ -346,6 +347,14 @@
       "Extra 2",
       "Answer Mask",
       "Original Mask"
+    ],
+    "Vocab": [
+      "Front",
+      "Back",
+      "Roots",
+      "Extra",
+      "Source",
+      "Reverse"
     ]
   }
 }
