@@ -53,12 +53,34 @@ END
 START
 Basic++
 What are the two exceptions to RBI's Novation Guidelines?
-Back: Novation undertaken by:
+Back: Novation undertaken:
+
 1. By a Central Counterparty (CCP) for settlement purposes.
-- {{c2::Novation undertaken under RBI's earlier 2013 circular on novation of OTC contracts.::Legacy circular exemption}}
+2. Under RBI's earlier 2013 circular on novation of OTC contracts.
+  
 Footnotes:
 Source: ₩₩₩
 Reverse:
+Tags: ;;;
+END
+
+---
+
+START
+Cloze
+RBI's 2013 Circular Rules on Novation of OTC Derivative Contracts:
+
+- Transferor bank must hold the contract for at least {{c1::6 months}} (if original maturity is up to 1 year) or {{c1::9 months}} (if over 1 year), unless winding up or under liquidation.
+
+- Transferee bank can undertake novation only if {{c2::the Remaining Party is its constituent borrower.}}*
+
+Extra: \* Suppose Tata Motors (Remaining Party) originally signed a currency derivative contract with HDFC Bank (Transferor). Later, HDFC Bank wants to exit the deal and hand its spot over to ICICI Bank (Transferee).
+
+- Under the old 2013 rule, ICICI Bank was only allowed to take over the contract if Tata Motors was already a borrowing customer of ICICI Bank.
+
+- If Tata Motors had never taken a loan from ICICI Bank, ICICI Bank could not step in.
+
+Source: ₩₩₩
 Tags: ;;;
 END
 
