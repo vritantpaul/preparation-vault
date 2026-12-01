@@ -1,5 +1,5 @@
 {
-  "findText": "_",
+  "findText": "*",
   "replaceText": "",
   "useRegEx": false,
   "selOnly": true,
