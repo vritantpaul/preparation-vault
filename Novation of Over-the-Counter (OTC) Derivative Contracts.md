@@ -8,7 +8,7 @@ TARGET DECK: Finance CA
 
 START
 Cloze
-**SEBI Rules for Novation of OTC Derivative Contracts:**
+**RBI Rules for Novation of OTC Derivative Contracts:**
 
 - {{c1::The <b>remaining party</b> must give prior consent before the exiting party transfers its position.::Approval requirement}}
 - {{c2::The <b>Novation</b>* must be executed at the prevailing market rate.::Pricing rule}}
