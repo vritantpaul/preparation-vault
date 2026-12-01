@@ -15,9 +15,11 @@ Cloze
     
 - {{c3::The existing contract's Mark-to-Market (MTM) value must be settled upfront between the transferor and transferee.::Valuation settlement}}
     
-- {{c4::Parties must use a standard novation agreement devised by FEDAI, FIMMDA, or a CCP.::Documentation rule}}
+- {{c4::Parties must use a standard novation agreement devised by FEDAI, FIMMDA, or a CCP.^::Documentation rule}}
 
-Extra: 'Novation' is the replacement of an exiting counterparty (transferor) with a new third party (transferee), extinguishing the old contract and creating a new contract between the remaining party and the transferee.
+Extra: \* 'Novation' is the replacement of an exiting counterparty (transferor) with a new third party (transferee), extinguishing the old contract and creating a new contract between the remaining party and the transferee.
+\***
+^ Alternatively, they may use a standard master agreement for novation transactions.
 Source: ₩₩₩
 Tags: ;;;
 END
@@ -26,9 +28,9 @@ END
 
 START
 Basic++
-Who sets the standard framework for Foreign Exchange (FX) Derivatives under under RBI's neuidelines?
-Back: **FEDAI** (Foreign Exchange Dealers' Association of India)
-Footnotes:
+Who sets the standard paperwork for <b>Foreign Exchange (FX) Derivatives</b> under under RBI's new guidelines?
+Back: Foreign Exchange Dealers' Association of India (FEDAI)*
+Footnotes: \* Or by a Central Counterparty (CCP)
 Source: ₩₩₩
 Reverse:
 Tags: ;;;
@@ -36,7 +38,17 @@ END
 
 ---
 
+START
+Basic++
+Who sets the standard paperwork for <b>Rupee Interest Rate, Bond Forward & Credit Derivatives</b> under under RBI's new guidelines?
+Back: Fixed Income Money Market and Derivatives Association of India (FIMMDA)*
+Footnotes: \* Or by a Central Counterparty (CCP)
+Source: ₩₩₩
+Reverse:
+Tags: ;;;
+END
 
+---
 
 # Notes
 
