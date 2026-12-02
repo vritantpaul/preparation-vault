@@ -245,3 +245,132 @@ Terms:
 ```
 The GA file consists of general awareness questions asked in the RBI Grade B examination for the past 6 years, while the AC Content Page consists of broad topic wise classification of questions. I want you to map each question to its respective category and tell me how many questions are asked from each category each year. Make a table. And if there are no questions asked from a certain category skip it. The first column should contain the categories from the AC Content Page file and the rest should contain years.
 ```
+
+# For Schemes - NotebookLM
+
+
+```
+Act as a subject-matter expert for the RBI Grade B examination (Phase 1 GA and Phase 2 ESI/FM objective papers).
+
+Based strictly on the uploaded report/summary, generate high-yield, exam-focused flashcards. Every card must test exact, falsifiable data points, structural dimensions, or institutional parameters that appear in the examination.
+
+CARD GENERATION RULES & TESTABLE ARCHETYPES:
+1. Publishing Identity & Scope:
+   - Publishing Body: Exact international organisation, UN agency, or government ministry.
+   - Frequency & Edition: Surveillance cycle or edition timeline (only if established, e.g., biennial, annual).
+   - Country/Entity Coverage: Total number of economies or states evaluated (e.g., 180 countries in EPI, 174 in HCI).
+
+2. Structural Framework & Methodology:
+   - Pillars & Dimensions: The primary pillars, domains, or sub-indices comprising the framework (e.g., four pillars of GII, three dimensions of HDI).
+   - Parameter Weightages: Sub-components carrying maximum weightage or specific indicator scoring criteria.
+   - Conceptual Frameworks: Specific matrices, taxonomies, or strategies introduced (e.g., "3i framework", "Polycrisis" definitions).
+
+3. India-Specific Standings & Metrics:
+   - Rankings & Scores: India's exact rank, absolute score, and year-on-year shift.
+   - Performance Extremes: The specific sub-pillar where India ranked highest vs. the sub-pillar where India lagged most.
+   - Domestic Sub-National Leaders: Top-ranking Indian states or union territories (for domestic indices like SDG India Index, SFSI, State Energy Index).
+   - Exact Macro Projections: Specific headline figures projected for India (e.g., real GDP growth rate %, inflation forecast, or forest cover %).
+
+4. Global Benchmarks & Extremes:
+   - Top & Bottom Performers: The #1 ranked nation and the last-ranked nation.
+   - Global Trajectory / Baseline: The overall global average score, median growth figure, or short-term vs. long-term global risk rankings (e.g., 2-year vs. 10-year risk horizon in WEF Global Risks Report).
+
+CARD FORMATTING INSTRUCTIONS:
+- Design cards as crisp Q&A or targeted Cloze deletions.
+- Keep each card focused on ONE testable fact (e.g., "What is India's rank in Index X?" or "Which parameter carries the highest weightage in Index Y?").
+- Do NOT create duplicate/cloze cards testing the same sentence in reverse.
+- Exclude generic commentary, promotional quotes from officials, and broad qualitative statements.
+```
+
+# For Reports - NotebookLM
+
+## Flashcards
+
+```
+Act as a subject-matter expert for the RBI Grade B examination (Phase 1 GA and Phase 2 ESI/FM objective papers).
+
+Based strictly on the uploaded report/summary, generate high-yield, exam-focused flashcards. Every card must test exact, falsifiable data points, structural dimensions, or institutional parameters that appear in the examination.
+
+CARD GENERATION RULES & TESTABLE ARCHETYPES:
+1. Publishing Identity & Scope:
+   - Publishing Body: Exact international organisation, UN agency, or government ministry.
+   - Frequency & Edition: Surveillance cycle or edition timeline (only if established, e.g., biennial, annual).
+   - Country/Entity Coverage: Total number of economies or states evaluated (e.g., 180 countries in EPI, 174 in HCI).
+
+2. Structural Framework & Methodology:
+   - Pillars & Dimensions: The primary pillars, domains, or sub-indices comprising the framework (e.g., four pillars of GII, three dimensions of HDI).
+   - Parameter Weightages: Sub-components carrying maximum weightage or specific indicator scoring criteria.
+   - Conceptual Frameworks: Specific matrices, taxonomies, or strategies introduced (e.g., "3i framework", "Polycrisis" definitions).
+
+3. India-Specific Standings & Metrics:
+   - Rankings & Scores: India's exact rank, absolute score, and year-on-year shift.
+   - Performance Extremes: The specific sub-pillar where India ranked highest vs. the sub-pillar where India lagged most.
+   - Domestic Sub-National Leaders: Top-ranking Indian states or union territories (for domestic indices like SDG India Index, SFSI, State Energy Index).
+   - Exact Macro Projections: Specific headline figures projected for India (e.g., real GDP growth rate %, inflation forecast, or forest cover %).
+
+4. Global Benchmarks & Extremes:
+   - Top & Bottom Performers: The #1 ranked nation and the last-ranked nation.
+   - Global Trajectory / Baseline: The overall global average score, median growth figure, or short-term vs. long-term global risk rankings (e.g., 2-year vs. 10-year risk horizon in WEF Global Risks Report).
+
+CARD FORMATTING INSTRUCTIONS:
+- Design cards as crisp Q&A or targeted Cloze deletions.
+- Keep each card focused on ONE testable fact (e.g., "What is India's rank in Index X?" or "Which parameter carries the highest weightage in Index Y?").
+- Do NOT create duplicate/cloze cards testing the same sentence in reverse.
+- Exclude generic commentary, promotional quotes from officials, and broad qualitative statements.
+```
+
+---
+## Reports
+
+```
+Act as an economic policy advisor and subject-matter expert for the RBI Grade B Phase 2 examination (Economic and Social Issues & Finance).
+
+Using strictly the uploaded report, synthesize an analytical, comprehensive briefing structured specifically for drafting 10-mark (400 words) and 15-mark (600 words) descriptive answers.
+
+Avoid superficial summaries or journalistic fluff. Structure the briefing under the following six thematic sections:
+
+---
+
+### 1. EXECUTIVE THESIS & MACROECONOMIC BACKDROP
+- Core Theme & Urgency: What is the central thesis of the report, and why was it published at this juncture (e.g., polycrisis, post-pandemic recovery, climate transition, middle-income trap)?
+- Foundational Context: The global macroeconomic or systemic environment highlighted by the releasing institution.
+- Core Terminology & Keywords: List 4–6 high-impact conceptual terms or phrases introduced in the report (e.g., "Middle-Income Trap 3i Strategy", "Climate Risk Transmission Channels", "Polycrisis", "Gender Social Norms Biases").
+
+### 2. CONCEPTUAL FRAMEWORKS & TAXONOMIES
+- Theoretical / Structural Models: Detail any analytical models, classification matrices, or multi-stage frameworks introduced in the text (e.g., stages of transition, taxonomy of risks, transmission channels).
+- Structural Pillars: Detail the core pillars or thematic axes governing the report's analysis, including what each pillar measures and evaluates.
+
+### 3. MAJOR GLOBAL FINDINGS & STRUCTURAL FAULT LINES
+- Systemic Vulnerabilities: The primary structural bottlenecks, inequalities, or risks identified globally across advanced and emerging economies.
+- Empirical Evidence & Benchmark Numbers: Specific data trends, percentages, or baseline projections supporting these findings (e.g., global debt ratios, productivity declines, employment gaps).
+
+### 4. INDIA-SPECIFIC DIAGNOSTIC & STRUCTURAL REALITIES
+- Current Standing & Trends: How does the report assess India's trajectory, structural resilience, or vulnerabilities?
+- Sub-Sectoral Gaps: Exact fault lines highlighted in the Indian context (e.g., female labour force participation, green financing deficits, informal sector productivity, financial inclusion quality).
+- Long-Term Transition Thresholds: Specific projections, timelines, or requirements estimated for India to achieve benchmark transitions (e.g., GDP/capital growth required, demographic window timelines).
+
+### 5. ACTIONABLE POLICY RECOMMENDATIONS & ROADMAP
+- Structural Reforms: Specific, actionable interventions recommended for policymakers across institutional, fiscal, and regulatory domains.
+- The Three-Pronged Strategy: Categorise the report's solutions into:
+  1. Immediate / Regulatory Fixes (short-term stability and compliance).
+  2. Institutional & Infrastructure Enablers (medium-term capacity building).
+  3. Systemic / Transformational Shifts (long-term policy reorientation).
+- Synergies with Existing Indian Policy: Identify direct linkages between the report’s recommendations and existing Government of India / RBI initiatives (e.g., PM GatiShakti, IBC, National Green Hydrogen Mission, Financial Inclusion Action Plan).
+
+### 6. READY-TO-USE ESSAY TEMPLATES (FOR 10 & 15-MARKERS)
+- 10-Marker Prompt Draft (400 words): Provide a ready-to-write response framework containing:
+  * Crisp 2-sentence introduction citing the report and its core finding.
+  * 3 distinct analytical dimensions with relevant sub-points.
+  * Balanced conclusion with a forward-looking policy prescription.
+- 15-Marker Evaluative Framework (600 words): Outline a multi-dimensional analysis addressing:
+  * Opportunities vs. systemic risks.
+  * Micro-level vs. macro-level structural implications.
+  * Clear, actionable way forward for regulatory bodies (RBI/SEBI) and the government.
+
+---
+Formatting Instructions:
+- Use clear bullet points, bold conceptual hooks, and concrete figures extracted from the text.
+- Maintain an authoritative, policy-grade tone suitable for Phase 2 answer writing.
+```
+
+---
