@@ -95,6 +95,10 @@ cssclasses:
 
 ---
 
+```
+<span class="rel-yes">Yes</span>
+```
+
 # Status
 
 ## High Priority
@@ -186,3 +190,5 @@ cssclasses:
 | NITI Aayog Three Year Agenda            | No              | N/A                                                                                                                                                                  | One-off / Concluded (2017–2020)   |
 | SECC Report                             | No              | N/A                                                                                                                                                                  | One-off / Concluded (2011 Census) |
 | WTO Summit Highlights                   | No              | N/A                                                                                                                                                                  | 2028 (MC15 — exact month TBD)     |
+
+---
