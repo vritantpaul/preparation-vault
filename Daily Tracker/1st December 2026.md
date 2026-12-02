@@ -4,7 +4,7 @@
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
 - [ ] Product Constancy
-- [ ] Macroeconomics Deck
+- [x] Macroeconomics Deck
 - [x] One Scheme
 
 <center>***</center>
