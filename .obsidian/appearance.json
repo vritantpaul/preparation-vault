@@ -3,7 +3,8 @@
   "theme": "system",
   "cssTheme": "Border",
   "enabledCssSnippets": [
-    "numbered-list"
+    "numbered-list",
+    "row-color"
   ],
   "baseFontSize": 17,
   "interfaceFontFamily": "JetBrains Mono",
