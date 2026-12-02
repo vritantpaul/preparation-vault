@@ -37,6 +37,7 @@
 \> Episodes:
 
 - [x] [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
+- [ ] [[6 Oct 2026_RBI Master Circular - SCs & STs_Finance 360.pdf]]
 
 ---
 
