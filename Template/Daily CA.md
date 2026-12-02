@@ -15,7 +15,7 @@ if (!currentDate.isValid()) {
     tR += `[[GA - ${previousDate.format("Do MMMM YYYY")}|⏪]] | [[GA - ${nextDate.format("Do MMMM YYYY")}|⏩]]`;
 }
 %>
-> <u>File Link</u>: [[<% tp.file.title %>]] 
+
 
 # Affairs Cloud
 
