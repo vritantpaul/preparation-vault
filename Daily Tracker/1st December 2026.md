@@ -22,7 +22,7 @@
 
 # Today's Agenda
 
-- [x] Today's Scheme: [[VB-G RAM G.png]]
+- [x] Today's Scheme: [[VB-G RAM G]]
 - [x] [[Novation of Over-the-Counter (OTC) Derivative Contracts]]
 
 ---
