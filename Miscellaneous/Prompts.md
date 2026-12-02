@@ -325,7 +325,7 @@ CARD FORMATTING INSTRUCTIONS:
 ```
 Act as an economic policy advisor and subject-matter expert for the RBI Grade B Phase 2 examination (Economic and Social Issues & Finance).
 
-Using strictly the uploaded report, synthesize an analytical, comprehensive briefing structured specifically for drafting 10-mark (400 words) and 15-mark (600 words) descriptive answers.
+Using strictly the uploaded report, synthesize an analytical, comprehensive briefing structured specifically for drafting 10-mark (400 words) and 15-mark (600 words) descriptive answers. Use layman's language without compromising on terminologies.
 
 Avoid superficial summaries or journalistic fluff. Structure the briefing under the following six thematic sections:
 
