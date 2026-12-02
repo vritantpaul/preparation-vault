@@ -4,6 +4,7 @@
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
 - [ ] Product Constancy
+- [ ] Percentage Conversion
 - [x] Macroeconomics Deck
 - [x] One Scheme
 

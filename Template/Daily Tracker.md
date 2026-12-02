@@ -11,8 +11,8 @@ tR += `[[${yesterday}|⏮️]] | [[${tomorrow}|⏭️]]`;
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
 - [ ] Product Constancy
+- [ ] Percentage Conversion
 - [ ] Macroeconomics Deck
-- [ ] General Awareness Deck
 - [ ] One Scheme
 
 <center>***</center>
