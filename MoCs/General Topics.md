@@ -1,7 +1,7 @@
 > [[Syllabus]]
 
 1. [[Financial Risk Management]]
-2. [[Basics of Derivatives]]
+2. [[MoCs/Basics of Derivatives]]
 3. [[Global Financial Markets & International Banking|Global Financial Markets & International Banking — Broad Trends & Latest Developments]]
 4. [[Financial Inclusion]]
 5. [[Alternate Source of Finance|Alternate Source of Finance, Private & Social Cost Benefit, Public-Private Partnership]]
