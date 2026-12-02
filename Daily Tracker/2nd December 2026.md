@@ -6,7 +6,7 @@
 - [ ] Product Constancy
 - [ ] Macroeconomics Deck
 - [ ] General Awareness Deck
-- [ ] One Scheme
+- [x] One Scheme
 
 <center>***</center>
 
@@ -23,6 +23,7 @@
 
 # Today's Agenda
 
-- [ ] Today's Scheme: 
+- [x] Today's Scheme: DAY-NRLM
+- [x] [[6 Oct 2026_RBI Master Circular - SCs & STs_Finance 360.pdf]]
 
 ---
