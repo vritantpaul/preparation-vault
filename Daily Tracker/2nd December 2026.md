@@ -17,7 +17,7 @@
 ---
 # Newspaper Articles
 
-
+- [ ] [[Cost of money.pdf]]
 
 ---
 
