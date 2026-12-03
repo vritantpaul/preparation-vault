@@ -39,6 +39,7 @@
 - [x] [[1 Oct 2026_Novation of OTC derivative contracts_Finance 360.pdf]]
 - [ ] [[6 Oct 2026_RBI Master Circular - SCs & STs_Finance 360.pdf]]
 - [x] [[MPC October 2026_Finance 360.pdf]]
+- [ ] [[Master Direction on Note Sorting Machines.pdf]]
 
 ---
 
