@@ -464,5 +464,23 @@
       ],
       "key": "D"
     }
+  ],
+  "obsidian-text-format:heading-upper": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "["
+    }
+  ],
+  "obsidian-text-format:heading-lower": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "]"
+    }
   ]
 }
