@@ -1,6 +1,6 @@
 ---
 cssclasses:
-  - row-color.css
+  - row-color
 ---
 > <u>Sources</u>:
 > - [[List of Important Reports [MockMentor].pdf]]
@@ -12,9 +12,7 @@ cssclasses:
 > ```
 > <span class="rel-yes">Yes</span>
 > ```
-> ```
-> <span class="rel-no">No</span>
-> ```
+>
 > ```
 > <span class="status-completed">Completed</span>
 > ```
