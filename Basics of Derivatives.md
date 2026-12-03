@@ -13,7 +13,7 @@ source: "[MockMentor](https://www.mockmentor.in/rbi-grade-b/phase-2/finance/deri
 - **Underlying asset:** the asset whose price determines the value of the derivative.
 - **Hedging:** reducing risk by taking an opposite position in a derivative. ([Example](https://www.investopedia.com/terms/h/hedge.asp#toc-hedging-example-using-a-put-option))
 - **Speculation:** taking a position to profit from expected price changes, accepting risk.
-- **Arbitrage:** making a riskless profit from price differences of the same asset in two markets.
+- **Arbitrage:** simultaneous purchase and sale of the same asset in different markets in order to profit from tiny differences in the asset's listed price.
 - **Leverage:** the ability to take a large position with a small amount of money, which magnifies both gains and losses.
 - **Notional value:** the face value of the underlying on which payments are based.
 
