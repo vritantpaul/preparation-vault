@@ -20,6 +20,17 @@
   background-color: rgba(46, 204, 113, 0.28) !important;
 }
 
+/* Override with light purple when .status-completed is present */
+.markdown-rendered tbody tr:has(.status-completed) > td,
+.cm-table-widget tbody tr:has(.status-completed) > td {
+  background-color: rgba(155, 89, 182, 0.18) !important;
+}
+
+.markdown-rendered tbody tr:has(.status-completed):hover > td,
+.cm-table-widget tbody tr:has(.status-completed):hover > td {
+  background-color: rgba(155, 89, 182, 0.28) !important;
+}
+
 /* Prevent themes from covering the row color in Live Preview */
 .cm-table-widget tbody tr .table-cell-wrapper {
   background-color: transparent !important;

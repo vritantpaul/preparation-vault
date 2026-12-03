@@ -1,0 +1,26 @@
+/* Default soft red for all table body rows */
+.markdown-rendered tbody tr > td,
+.cm-table-widget tbody tr > td {
+  background-color: rgba(231, 76, 60, 0.18) !important;
+}
+
+.markdown-rendered tbody tr:hover > td,
+.cm-table-widget tbody tr:hover > td {
+  background-color: rgba(231, 76, 60, 0.28) !important;
+}
+
+/* Override with soft green when .rel-yes is present */
+.markdown-rendered tbody tr:has(.rel-yes) > td,
+.cm-table-widget tbody tr:has(.rel-yes) > td {
+  background-color: rgba(46, 204, 113, 0.18) !important;
+}
+
+.markdown-rendered tbody tr:has(.rel-yes):hover > td,
+.cm-table-widget tbody tr:has(.rel-yes):hover > td {
+  background-color: rgba(46, 204, 113, 0.28) !important;
+}
+
+/* Prevent themes from covering the row color in Live Preview */
+.cm-table-widget tbody tr .table-cell-wrapper {
+  background-color: transparent !important;
+}
