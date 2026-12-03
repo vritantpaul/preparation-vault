@@ -11,7 +11,7 @@ source: "[MockMentor](https://www.mockmentor.in/rbi-grade-b/phase-2/finance/deri
 
 - **Derivative[^1]:** a financial contract whose value depends on (is derived from) the value of an underlying asset, such as a share, an index, a currency, a commodity or an interest rate. The Securities Contracts (Regulation) Act, 1956 defines derivatives to include contracts deriving value from the prices of underlying securities.
 - **Underlying asset:** the asset whose price determines the value of the derivative.
-- **Hedging:** reducing risk by taking an opposite position in a derivative.
+- **Hedging:** reducing risk by taking an opposite position in a derivative. ([Example](https://www.investopedia.com/terms/h/hedge.asp#toc-hedging-example-using-a-put-option))
 - **Speculation:** taking a position to profit from expected price changes, accepting risk.
 - **Arbitrage:** making a riskless profit from price differences of the same asset in two markets.
 - **Leverage:** the ability to take a large position with a small amount of money, which magnifies both gains and losses.

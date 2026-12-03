@@ -12,7 +12,9 @@ cssclasses:
 > ```
 > <span class="rel-yes">Yes</span>
 > ```
-> 
+> ```
+> <span class="rel-no">No</span>
+> ```
 > ```
 > <span class="status-completed">Completed</span>
 > ```
