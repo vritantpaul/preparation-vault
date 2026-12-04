@@ -47,5 +47,6 @@
 \> Cards:
 
 1. [[Novation of Over-the-Counter (OTC) Derivative Contracts]]
+2. [[Credit Risk-o-Meter]]
 
 ---
