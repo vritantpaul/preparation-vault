@@ -15,8 +15,9 @@ SEBI's six-tier credit risk-o-meter for debt securities provisions shall apply o
 5. {{c5::Market Linked Debentures (MLDs)::Debt instruments whose returns are linked to the performance of an underlying market index, security or other reference variable.}}
 
 Extra: 
-Source: ₩₩₩
-Tags: ;;;
+Source: [[15 Oct 2026_Project Jagrook and SEBI Updates_Finance 360.pdf]]
+Tags: B&F
+<!--ID: 1796369535034-->
 END
 
 ---
@@ -30,9 +31,10 @@ Back:
 3. For unsecured debt instruments, word "unsecured" shall be mentioned in bold red text.
 
 Footnotes: \* Online Bond Platform Provider
-Source: ₩₩₩
+Source: [[15 Oct 2026_Project Jagrook and SEBI Updates_Finance 360.pdf]]
 Reverse:
-Tags: ;;;
+Tags: B&F
+<!--ID: 1796369535102-->
 END
 
 ---
@@ -41,15 +43,17 @@ START
 Cloze
 According to SEBI's six-tier credit risk-o-meter for debt securities provisions, Credit Risk-o-Meter shall be disclosed in: 
 
-1. Offer document
-2. Abridged Prospectus
-3. Private Placement Memorandum
-4. Memorandum All advertisements of Issuer/OBPPs
-5. Web and mobile platforms of OBPPs
+1. {{c1::Offer document::Contains detailed information about the securities being offered.}}
+2. {{c2::Abridged Prospectus::A shortened version of the prospectus containing key information for investors.}}
+3. {{c3::Private Placement Memorandum::Contains relevant information about securities offered through private placement.}}
+4. {{c4::Memorandum All advertisements of Issuer/OBPPs::Must disclose the Credit Risk-o-Meter in advertisements.}}
+5. {{c5::Web and mobile platforms of OBPPs::Must display it on the online platforms of Online Bond Platform Providers (OBPPs).}}
 
 Extra: 
-Source: ₩₩₩
-Tags: ;;;
+Source: [[15 Oct 2026_Project Jagrook and SEBI Updates_Finance 360.pdf]]
+Tags: B&F
+<!--ID: 1796369535158-->
 END
 
 ---
+
