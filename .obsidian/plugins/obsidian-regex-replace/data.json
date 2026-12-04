@@ -1,7 +1,7 @@
 {
-  "findText": "*",
+  "findText": "<.*?b>",
   "replaceText": "",
-  "useRegEx": false,
+  "useRegEx": true,
   "selOnly": true,
   "caseInsensitive": true,
   "processLineBreak": false,
