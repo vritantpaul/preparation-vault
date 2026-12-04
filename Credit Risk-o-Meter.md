@@ -20,3 +20,36 @@ Tags: ;;;
 END
 
 ---
+
+START
+Basic++
+According to SEBI's six-tier credit risk-o-meter for debt securities provisions, what are the issuers/OBPPs* are directed to disclose below the Credit risk-o-meter?
+Back: 
+1. Name of the credit rating agency (CRA).
+2. Actual credit rating of the respective debt security in text format.
+3. For unsecured debt instruments, word "unsecured" shall be mentioned in bold red text.
+
+Footnotes: \* Online Bond Platform Provider
+Source: ₩₩₩
+Reverse:
+Tags: ;;;
+END
+
+---
+
+START
+Cloze
+According to SEBI's six-tier credit risk-o-meter for debt securities provisions, Credit Risk-o-Meter shall be disclosed in: 
+
+1. Offer document
+2. Abridged Prospectus
+3. Private Placement Memorandum
+4. Memorandum All advertisements of Issuer/OBPPs
+5. Web and mobile platforms of OBPPs
+
+Extra: 
+Source: ₩₩₩
+Tags: ;;;
+END
+
+---
