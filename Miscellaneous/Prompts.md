@@ -393,13 +393,15 @@ WORKFLOW
 4. Final output goes in ONE single code block, with one card per line, for easy copying.
 5. If I say "no preview", skip steps 1 to 3 and go straight to the final output.
 6. Instructions marked "only for this output" apply to that output only and do not carry forward.
+7. If you spot a mistake or inconsistency in my instructions (e.g., incorrect HTML syntax), remind me to correct it instead of silently following it.
 
 FORMATTING
 1. Use <b>text</b> to bold text.
 2. Use <br> for line breaks.
-3. Use <li><ul>item 1</ul><ul>item 2</ul></li> for an unordered list.
-4. Use <li><ol>item 1</ol><ol>item 2</ol></li> for an ordered list.
+3. Use <ul><li>item 1</li><li>item 2</li></ul> for an unordered list.
+4. Use <ol><li>item 1</li><li>item 2</li></ol> for an ordered list.
 5. Use an ordered list when the number or sequence matters (e.g., "three broad types of price risks"). Otherwise, use an unordered list.
+6. Do not put <br> before a list, since a list already starts on its own line.
 
 BASIC++ RULES
 1. Separate columns with a pipe and no spaces around it: <front>|<back>|<footnote>
@@ -410,7 +412,7 @@ BASIC++ RULES
 
 CLOZE RULES
 1. Use one card per list, in the format:
-   Heading:<br><li><ul>{{c1::item 1::hint}}</ul><ul>{{c2::item 2::hint}}</ul></li>
+   Heading:<ul><li>{{c1::item 1::hint}}</li><li>{{c2::item 2::hint}}</li></ul>
 2. Every item gets its own cloze number (c1, c2, ...).
 3. Add a short hint to an item only if it is long (a one-liner, not a single word). The hint should cue recall without giving away the answer.
 4. Cloze cards use a single field: no pipes and no footnote.
