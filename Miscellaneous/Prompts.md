@@ -391,5 +391,17 @@ Formatting:
 2. Use <li><ul>item 1</ul><ul>item 2</ul></li> to create an unordered list.
 3. Use <li><ol>item 1</ol><ol>item 2</ol></li> to create an ordered list.
 
-Column Separation: Use pipe (|) to separate columns.
+Column Separation: Use pipe (|) to separate columns. <front> | <back> | <footnote>
+
+Instruction:
+1. For definition, frame question like "What are <b>Forwards</b>?". Highlight the key term by bolding it.
+2. Truncate the answer and keep it as short as possible without losing its meaning, for instance, "A contract between two parties obligating each to exchange a particular good or instrument at a set price on a future date."
+3. Cloze is reserved for long lists. E.g.,
+   
+	Heading:
+	
+	<li><ul>{{c1::item 1::hint}}</ul><ul>{{c1::item 2::hint}}</ul></li>
+
+	Each item should be a one-liner at most
+
 ```
