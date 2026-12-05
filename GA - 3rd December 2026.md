@@ -30,12 +30,37 @@ tags:
 > 
 >
 
-> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=22&selection=237,1,239,82&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.22]]
-> > India’s life expectancy has increased from 69.3 years (in 2015) to 72.5 years (in 2025).
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=29&selection=170,0,185,1&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.29]]
+> > ✓ What? Appointment of new DRDO Chairman ✓ Appointed: Dr. Jagannath Nayak
 > 
 >
 
-> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=23&selection=21,18,30,1&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.23]]
-> >  the Mean years of schooling in India stands at 7.3 years; while the expected years of schooling for children have reached 13 years.
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=29&selection=202,0,208,1&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.29]]
+> > ✓ Predecessor: Dr. Samir V. Kamat
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=31&selection=96,0,99,14&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.31]]
+> > What? 2026 Davis Cup
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=31&selection=112,0,126,1&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.31]]
+> > ✓ Where? BolognaFiere, Bologna, Italy (hard, indoors) ✓ Winner: Italy (defeated Spain 2–1)
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=31&selection=134,0,139,45&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.31]]
+> > ✓ Historic First: First nation with 4 straight titles since USA
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=33&selection=143,13,154,1&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.33]]
+> > International Day of Persons with Disabilities (IDPwD) annually on 3 December
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-3-2026-by-AffairsCloud-1-v01.pdf#page=33&selection=174,0,178,1&color=note|Toppers-CA-December-3-2026-by-AffairsCloud-1-v01, p.33]]
+> > 2026 Theme: “The CRPD at 20: Building on Progress, Advancing the Future”.
 > 
 > 
