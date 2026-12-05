@@ -29,3 +29,8 @@
 - [ ] 
 
 ---
+
+> [!PDF|note] [[Toppers-CA-December-4-2026-by-AffairsCloud-1-v01.pdf#page=31&selection=199,4,213,1&color=note|Toppers-CA-December-4-2026-by-AffairsCloud-1-v01, p.31]]
+> > United Nations (UN) observes the International Day of Banks annually on 4 December
+> 
+> 
