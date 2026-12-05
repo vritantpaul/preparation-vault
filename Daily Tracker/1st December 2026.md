@@ -19,7 +19,7 @@
 
 - [ ] [[Delimitation passed in LS.pdf]]
 - [ ] [[India breaks into high HDI.pdf]]
-- [ ] [[Dollar window for OMCs.pdf]]
+- [x] [[Dollar window for OMCs.pdf]]
 
 ---
 
