@@ -23,7 +23,7 @@
 
 # Today's Agenda
 
-- [ ] Today's Scheme: Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)
-- [ ] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
+- [x] Today's Scheme: Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)
+- [x] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
 
 ---
