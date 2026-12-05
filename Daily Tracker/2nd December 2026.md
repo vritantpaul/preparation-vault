@@ -18,6 +18,9 @@
 # Newspaper Articles
 
 - [ ] [[Cost of money.pdf]]
+- [ ] [[Warren Buffett's legacy.pdf]]
+- [ ] [[Persons with disabilities.pdf]]
+- [ ] [[Test for growing bond market.pdf]]
 
 ---
 
