@@ -1,0 +1,26 @@
+> [[10th December 2026|⏮️]] | [[12th December 2026|⏭️]]
+
+# Daily Targets 🎯
+
+- [ ] Affairs Cloud PDF (Read  & Highlight)
+- [ ] Product Constancy
+- [ ] Percentage Conversion
+- [ ] Macroeconomics Deck
+- [ ] One Scheme>***</center>
+
+
+> 🗓️Daily Affairs Cloud: [[GA - 5th December 2026]]
+
+
+---
+# Newspaper Articles
+
+
+
+---
+
+# Today's Agenda
+
+- [ ] Today's Scheme: 
+
+---

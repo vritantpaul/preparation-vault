@@ -18,7 +18,7 @@ tR += `[[${yesterday}|⏮️]] | [[${tomorrow}|⏭️]]`;
 <center>***</center>
 
 
-> 🗓️Daily Affairs Cloud: [[GA - <% tp.date.now("Do MMMM YYYY") %>]]
+> 🗓️Daily Affairs Cloud: [[GA - <% baseDate.format("Do MMMM YYYY") %>]]
 
 
 ---
