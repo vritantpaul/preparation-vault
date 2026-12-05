@@ -1,4 +1,4 @@
-> [[3rd December 2026]] | [[5th December 2026|⏭️]]
+> [[3rd December 2026|⏪]] | [[5th December 2026|⏭️]]
 
 # Daily Targets 🎯
 
