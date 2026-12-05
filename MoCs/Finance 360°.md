@@ -41,7 +41,7 @@
 - [x] [[MPC October 2026_Finance 360.pdf]]
 - [x] [[Master Direction on Note Sorting Machines.pdf]]
 - [x] [[15 Oct 2026_Project Jagrook and SEBI Updates_Finance 360.pdf]]
-- [ ] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
+- [x] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
 
 ---
 
