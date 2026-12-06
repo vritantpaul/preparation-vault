@@ -25,6 +25,6 @@
 
 - [x] Today's Scheme: Lead Bank Scheme
 - [x] [[15 Oct 2026_Project Jagrook and SEBI Updates_Finance 360.pdf]]
-- [x] The Derivatives Market
+- [x] [[MoCs/Basics of Derivatives|Basics of Derivatives]]
 
 ---
