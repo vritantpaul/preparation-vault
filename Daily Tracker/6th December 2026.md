@@ -3,10 +3,10 @@
 # Daily Targets 🎯
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
-- [ ] Product Constancy
-- [ ] Percentage Conversion
-- [ ] Macroeconomics Deck
-- [ ] One Scheme
+- [x] Product Constancy
+- [x] Percentage Conversion
+- [x] Macroeconomics Deck
+- [x] One Scheme
 
 <center>***</center>
 
