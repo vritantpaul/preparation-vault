@@ -42,7 +42,8 @@
 - [x] [[Master Direction on Note Sorting Machines.pdf]]
 - [x] [[15 Oct 2026_Project Jagrook and SEBI Updates_Finance 360.pdf]]
 - [x] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
-- [ ] [[RBI Announces Regulation for FEM and FERR.pdf]]
+- [x] [[RBI Announces Regulation for FEM and FERR.pdf]]
+- [ ] [[27 Oct 2026_RBI Data centre_Finance 360.pdf]]
 
 ---
 
