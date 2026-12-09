@@ -23,6 +23,7 @@
 
 # Today's Agenda
 
-- [ ] Today's Scheme: 
+- [x] Today's Scheme: Pradhan Mantri Jan Dhan Yojana (PMJDY) 
+- [x] [[27 Oct 2026_RBI Data centre_Finance 360.pdf]]
 
 ---
