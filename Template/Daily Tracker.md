@@ -10,9 +10,9 @@ tR += `[[${yesterday}|⏮️]] | [[${tomorrow}|⏭️]]`;
 # Daily Targets 🎯
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
-- [ ] Product Constancy
 - [ ] Percentage Conversion
-- [ ] Macroeconomics Deck
+- [ ] Finance CA Deck
+- [ ] Schemes Deck
 - [ ] One Scheme
 
 <center>***</center>
