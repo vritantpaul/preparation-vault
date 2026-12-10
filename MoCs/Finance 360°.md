@@ -50,7 +50,8 @@
 
 \> Affairs Cloud Monthly Banking Awareness: 
 
-- [ ] [[Banking-Economy-PDF-October-2026-by-AffairsCloud-1-v01.pdf]] 
+- [ ] [[Banking-Economy-PDF-October-2026-by-AffairsCloud-1-v01.pdf]]
+	- [ ] [[October - Banking CA Affairs Cloud]]
 
 ---
 
@@ -60,8 +61,6 @@
 2. [[Credit Risk-o-Meter]]
 
 ---
-
-
 ## November
 
 
