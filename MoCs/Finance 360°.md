@@ -44,7 +44,13 @@
 - [x] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
 - [x] [[RBI Announces Regulation for FEM and FERR.pdf]]
 - [x] [[27 Oct 2026_RBI Data centre_Finance 360.pdf]]
-- [ ] [[RBI Implemented Leverage Ratio Standard.pdf]]
+- [x] [[RBI Implemented Leverage Ratio Standard.pdf]]
+
+---
+
+\> Affairs Cloud Monthly Banking Awareness: 
+
+- [ ] [[Banking-Economy-PDF-October-2026-by-AffairsCloud-1-v01.pdf]] 
 
 ---
 
@@ -52,5 +58,21 @@
 
 1. [[Novation of Over-the-Counter (OTC) Derivative Contracts]]
 2. [[Credit Risk-o-Meter]]
+
+---
+
+
+## November
+
+
+\> Episodes:
+
+- [ ] [[5 Nov 2026_RBI Forthcoming Instructions_Finance 360.pdf]]
+
+---
+
+\> Affairs Cloud Monthly Banking Awareness: 
+
+- [ ] [[Banking-Economy-PDF-November-2026-by-AffairsCloud-1-v01.pdf]]
 
 ---
