@@ -67,7 +67,7 @@
 
 \> Episodes:
 
-- [ ] [[5 Nov 2026_RBI Forthcoming Instructions_Finance 360.pdf]]
+- [ ] [[Commercial Banks – Forthcoming Instructions Amendment Directions, 2026.pdf]]
 
 ---
 

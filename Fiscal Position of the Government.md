@@ -2,7 +2,7 @@
 tags:
   - ObsidianToAnki
 ---
-TARGET DECK: Finance CA::[SFR] Ch 1: Fiscal Position
+TARGET DECK: * Finance CA::[SFR] Ch 1: Fiscal Position
 
 > [[State Finances]]
 > <u>Source</u>: [[State Finances.pdf]]

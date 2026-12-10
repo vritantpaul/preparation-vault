@@ -2,7 +2,7 @@
 tags:
   - ObsidianToAnki
 ---
-TARGET DECK: Finance CA::16th Finance Commission
+TARGET DECK: * Finance CA::16th Finance Commission
 
 > [[16th Finance Commission.pdf]]
 
