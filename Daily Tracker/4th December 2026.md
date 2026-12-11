@@ -2,7 +2,7 @@
 
 # Daily Targets 🎯
 
-- [ ] Affairs Cloud PDF (Read  & Highlight)
+- [x] Affairs Cloud PDF (Read  & Highlight)
 - [x] Product Constancy
 - [x] Percentage Conversion
 - [x] Macroeconomics Deck
@@ -17,6 +17,14 @@
 ---
 # Newspaper Articles
 
+- [ ] [[Launch of free coaching portal.pdf]]
+- [ ] [[Repo rate hike.pdf]]
+- [ ] [[Forex levels sufficient.pdf]]
+- [ ] [[OECD forecast.pdf]]
+- [ ] [[WEF jobs report.pdf]]
+- [ ] [[Foreign investment norms eased.pdf]]
+- [ ] [[RBI guv interview.pdf]]
+- [ ] [[General purpose bonds (1).pdf]]
 
 
 ---

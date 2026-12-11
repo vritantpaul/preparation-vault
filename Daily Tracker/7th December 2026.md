@@ -3,9 +3,9 @@
 # Daily Targets 🎯
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
-- [ ] Product Constancy
-- [ ] Percentage Conversion
-- [ ] Macroeconomics Deck
+- [x] Product Constancy
+- [x] Percentage Conversion
+- [x] Macroeconomics Deck
 - [ ] One Scheme
 
 <center>***</center>
@@ -17,12 +17,13 @@
 ---
 # Newspaper Articles
 
-
+- [ ] [[FDI inflows.pdf]]
+- [ ] [[Clear limits on AI agents.pdf]]
 
 ---
 
 # Today's Agenda
 
-- [ ] Today's Scheme: 
+- [ ] Today's Scheme:
 
 ---

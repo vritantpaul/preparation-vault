@@ -17,7 +17,7 @@
 ---
 # Newspaper Articles
 
-
+- [ ] [[Forex reserves rules.pdf]]
 
 ---
 

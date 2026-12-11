@@ -17,13 +17,14 @@
 ---
 # Newspaper Articles
 
-
+- [ ] [[General purpose bonds (2).pdf]]
 
 ---
 
 # Today's Agenda
 
-- [ ] Today's Scheme: 
-- [ ] [[MoCs/Basics of Derivatives|Basics of Derivatives]]
+- [x] Today's Scheme: Small Savings Scheme
+- [x] [[RBI Announces Regulation for FEM and FERR.pdf]]
+- [x] [[MoCs/Basics of Derivatives|Basics of Derivatives]]
 
 ---
