@@ -18,6 +18,11 @@
 # Newspaper Articles
 
 - [ ] [[Losing sheen.pdf]]
+- [ ] [[Governor's baptism.pdf]]
+- [ ] [[Largest overseas FPI.pdf]]
+- [ ] [[QCCP status.pdf]]
+- [ ] [[Scam alert.pdf]]
+- [ ] [[Industrial job base.pdf]]
 
 ---
 

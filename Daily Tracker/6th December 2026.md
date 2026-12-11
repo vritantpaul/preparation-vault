@@ -23,8 +23,7 @@
 
 # Today's Agenda
 
-- [x] Today's Scheme: Small Savings Scheme
+- [x] Today's Scheme: Small Savings Scheme (SSS)
 - [x] [[RBI Announces Regulation for FEM and FERR.pdf]]
-- [x] [[MoCs/Basics of Derivatives|Basics of Derivatives]]
 
 ---

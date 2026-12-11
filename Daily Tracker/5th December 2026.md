@@ -25,6 +25,5 @@
 
 - [x] Today's Scheme: Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)
 - [x] [[Sharing-Voting Rights & CRR – Changes by RBI.pdf]]
-- [x] [[MoCs/Basics of Derivatives|Basics of Derivatives]]
 
 ---
