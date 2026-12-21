@@ -482,5 +482,14 @@
       ],
       "key": "]"
     }
+  ],
+  "pdf-plus:adapt-to-theme": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "D"
+    }
   ]
 }
