@@ -24,8 +24,7 @@
 # Today's Agenda
 
 - [ ] Today's Scheme: Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
-- [ ] 90 minutes of QA
-- [ ] 60 minutes of LR
+- [ ] 180 minutes of QA (185)
 - [ ] [[GA - 5th December 2026]]
 - [ ] [[GA - 6-7th December 2026]]
 - [ ] [[Commercial Banks – Forthcoming Instructions Amendment Directions, 2026.pdf]]
