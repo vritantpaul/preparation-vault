@@ -11,7 +11,7 @@
 <center>***</center>
 
 
-> 🗓️Daily Affairs Cloud: [[GA - 6th December 2026]]
+> 🗓️Daily Affairs Cloud: [[GA - 6-7th December 2026]]
 
 
 ---

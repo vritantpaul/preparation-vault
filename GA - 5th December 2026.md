@@ -2,7 +2,7 @@
 tags:
   - DailyCA
 ---
-> [[GA - 4th December 2026|⏪]] | [[GA - 6th December 2026|⏩]]
+> [[GA - 4th December 2026|⏪]] | [[GA - 6-7th December 2026|⏩]]
 
 # Affairs Cloud
 

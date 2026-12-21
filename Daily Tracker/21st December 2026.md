@@ -4,9 +4,9 @@
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
 - [ ] Percentage Conversion
-- [ ] Finance CA Deck
+- [x] Finance CA Deck
 - [ ] Schemes Deck
-- [ ] One Scheme
+- [x] One Scheme
 
 <center>***</center>
 
@@ -25,11 +25,11 @@
 
 - [x] Today's Scheme: Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
 - [x] 180 minutes of QA (185)
-- [ ] [[GA - 5th December 2026]]
-- [ ] [[GA - 6-7th December 2026]]
+- [x] [[GA - 5th December 2026]]
+- [x] [[GA - 6-7th December 2026]]
 - [ ] [[Commercial Banks – Forthcoming Instructions Amendment Directions, 2026.pdf]]
 - [ ] Catch up with the Schemes deck reviews. 
-- [ ] Catch up with the Finance GA deck reviews. 
+- [x] Catch up with the Finance GA deck reviews. 
 - [ ] Narrow down the Schemes deck.
 
 ---
