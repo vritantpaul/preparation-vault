@@ -54,4 +54,28 @@ tags:
 > [!PDF|note] [[Toppers-CA-December-5-2026-by-AffairsCloud-1-v01.pdf#page=21&selection=110,0,132,1&color=note|Toppers-CA-December-5-2026-by-AffairsCloud-1-v01, p.21]]
 > > About International IDEA: India and South Africa are founding members, while the United States of America (USA) and Japan are observer countries. Secretary-General: Dr. Kevin Casas-Zamora (since August 2019). Headquarters: Stockholm, Sweden
 > 
+>
+
+> [!PDF|note] [[Toppers-CA-December-5-2026-by-AffairsCloud-1-v01.pdf#page=24&selection=28,0,55,59&color=note|Toppers-CA-December-5-2026-by-AffairsCloud-1-v01, p.24]]
+> > Gagan Narang was elected unopposed as the President of the Indian Olympic Association (IOA) for the 2026–2030 term, succeeding P.T. Usha
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-5-2026-by-AffairsCloud-1-v01.pdf#page=25&selection=220,18,267,1&color=note|Toppers-CA-December-5-2026-by-AffairsCloud-1-v01, p.25]]
+> > Padma Shri Professor K. VijayRaghavan, Indian geneticist and developmental biologist based in Bengaluru, Karnataka, was appointed Foreign Secretary and Vice-President (VP) of the Royal Society by the United Kingdom’s (UK) national academy of sciences, becoming the first Indian and the first person based outside the UK to hold the position. • He succeeded Professor Sir Mark Walport
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-5-2026-by-AffairsCloud-1-v01.pdf#page=26&selection=121,0,141,1&color=note|Toppers-CA-December-5-2026-by-AffairsCloud-1-v01, p.26]]
+> > World Boxing Cup 2026 was held from November at the Martial Arts Arena in Tashkent, Uzbekistan, where India finished 9th with 12 medals
+> 
+>
+
+> [!PDF|note] [[Toppers-CA-December-5-2026-by-AffairsCloud-1-v01.pdf#page=26&selection=238,0,247,25&color=note|Toppers-CA-December-5-2026-by-AffairsCloud-1-v01, p.26]]
+> > Medal Tally: Uzbekistan (15 medals); Russia 2nd; Kazakhstan 3rd 
+>
+
+> [!PDF|note] [[Toppers-CA-December-5-2026-by-AffairsCloud-1-v01.pdf#page=27&selection=263,0,268,1&color=note|Toppers-CA-December-5-2026-by-AffairsCloud-1-v01, p.27]]
+> > Indian Navy Day 2026– December 4
+> 
 > 
