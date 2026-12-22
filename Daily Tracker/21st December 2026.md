@@ -3,7 +3,7 @@
 # Daily Targets 🎯
 
 - [ ] Affairs Cloud PDF (Read  & Highlight)
-- [ ] Percentage Conversion
+- [x] Percentage Conversion
 - [x] Finance CA Deck
 - [ ] Schemes Deck
 - [x] One Scheme
