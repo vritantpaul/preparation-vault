@@ -1,5 +1,3 @@
-Here is the thorough version with **Part 3** removed, no decorative characters like `=`, and **Government Schemes** and **Banking & Finance** excluded. It preserves all the specific examples and negative filters while staying compact enough for the Studio Quiz Tool:
-
 ```
 Act as a senior paper-setter for the RBI Grade B Phase 1 General Awareness (GA) examination. Generate a high-yield quiz strictly from the uploaded source material. Because these sources contain general current affairs compiled for multiple exams (SSC, Bank Clerk, State PSC, UPSC), aggressively filter out all low-yield froth and test ONLY the high-yield archetypes below. Exclude Government Schemes and Banking/Finance news, as those are covered separately.
 
@@ -42,5 +40,3 @@ PART 2: WHAT TO AVOID (STRICT FROTH FILTERS)
 - Sports Trivia & Cultural/Obituary Fluff: Exclude tournament prize money, player retirements, Formula 1 races, routine bilateral cricket scores, Word of the Year, film festival recaps, obscure UN days, academic exoplanet discoveries, and routine political/business/foreign obituaries (include obituaries only for historic national pioneers or Bharat Ratna recipients).
 - Anti-Bloat Rule: Generate at most ONE high-yield question per qualifying news item; never create multiple questions from the same sentence.
 ```
-
-If you hit a strict character cap in the Studio Quiz Tool, let me know the exact character or word limit and I can trim only the redundant phrasing while keeping every single example intact.
