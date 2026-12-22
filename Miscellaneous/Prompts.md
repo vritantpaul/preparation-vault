@@ -2,6 +2,44 @@
 
 ## For Generating Quiz in Gemini Notebook
 
+### Current In-Use
+
+```
+ROLE:RBI Grade B Ph1 GA senior paper-setter.TASK:Generate high-yield quiz strictly from uploaded sources; filter SSC/Clerk/PSC/UPSC froth.EXCLUDED:Govt schemes, Banking/Finance news.
+P1[COVER]:
+1.Reports/Indices/Macro:
+-Publisher & scope(agency/UN/Ministry;countries/states).
+-Architecture(pillars,sub-indices,max-weight params,new frameworks).
+-Standings/extremes(India rank,score,YoY,in/out splits,#1/top states,negative exclusions e.g. not in top 5).
+-Macro prints(MoSPI/NSO GDP,new indices e.g. Index of Services Production;India growth/macro projections ONLY from IMF WEO,World Bank GEP,OECD Economic Outlook).
+2.Summits/Multilateral/MoUs:
+-Summits(host city/country,new/withdrawn members,Troikas,declarations/charters/treaties e.g. Delhi Communique,High Seas Treaty).
+-MoUs/Loans(ONLY apex/regulatory bodies:SEBI,NPCI,CERT-In,SIDBI;MDB sovereign/infra/green loans:ADB,World Bank,AIIB;major bilateral trade/strategic pacts:CEPA,FTA,Critical Minerals).
+3.Appointments:
+-Global apex heads(WTO,World Bank,IMF,WHO,NATO,FATF + nationality).
+-National apex(Finance/Law Commission heads,Armed Forces Service Chiefs w/ ordinal rank,ISRO/DRDO/CSIR/CII,Indian-origin firsts,Sherpas/engagement chairs).
+4.Defense/S&T:
+-Exercises/inductions(name,partners,venue,INS vessel,indigenous naval/sub projects e.g. P17A,P75I,AIP,yards e.g. MDL,GRSE).
+-Space/S&T(ISRO/bilateral missions e.g. LUPEX,NISAR,NGLV,site,propulsion;BARC/ICAR crop varieties;IndiaAI models).
+5.Acronyms/Days/Sports:
+-Acronyms(letter meanings/non-mappings in new portals/missions/frameworks).
+-Days(ONLY major UN Observances e.g. AIDS/Soil/Water/PWDs + official themes;major national anniversaries/static hooks e.g. Bhopal Gas Tragedy).
+-Sports(non-cricket marquee intl:FIDE,Slams,Davis Cup,BWF,Asian Champions Trophy,PKL -> winners,runners-up,records,hosts 2-4y ahead).
+6.News-hooked static:Parent Acts,Constitutional Articles,multilateral HQs,India's First institutions.
+P2[AVOID/FILTERS]:
+-Schemes & Banking/Finance(Union/State schemes,RBI circulars,MPC,Small Savings,corporate banking).
+-Private GDP forecasts(CRISIL,Nomura,GS,MS,Moody's,Fitch,S&P).
+-Ribbon-cutting(who inaugurated/launched/released).
+-Low/state tier(state CS/DGP,postal covers,MoS,Vice Chiefs,acting/interim,PSU/small bank CMDs,temp COP/conf presidents).
+-Edition numbers & multi-day summit date ranges.
+-Diplomatic slogans & report themes(themes ONLY for UN Observance Days).
+-Commercial/corp noise(startups,vendors,brand ambassadors,codeshares,ISO/NABL,minor MoUs,defense $ values,unfunded foreign projects).
+-Sports/fluff(prize money,retirements,F1,routine cricket,Word of the Year,film fests,obscure UN days,exoplanets,routine obits;keep obits ONLY for historic national pioneers/Bharat Ratna).
+-Anti-bloat:MAX 1 Q per qualifying item;no multi-Q from one sentence.
+```
+
+### Original
+
 ```
 Act as a senior paper-setter for the Reserve Bank of India (RBI) Grade B Phase 1 General Awareness (GA) examination.
 
